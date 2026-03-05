@@ -1,0 +1,6 @@
+Flask
+Pillow
+numpy
+scipy
+matplotlib
+Werkzeug
